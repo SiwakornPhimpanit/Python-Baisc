@@ -1,0 +1,16 @@
+def say_hello(name):
+    print("สวัสดี", name)
+
+say_hello("สมชาย")
+say_hello("สมหญิง")
+say_hello("สมปอง")
+say_hello("สมศรี")
+say_hello("สมหมาย")
+say_hello("สมบัติ")
+say_hello("สมฤดี")
+say_hello("สมจิตร")
+say_hello("สมพงษ์")
+say_hello("สมรักษ์")
+say_hello("สมใจ")
+say_hello("สมฤทัย")
+say_hello("สมศักดิ์")
